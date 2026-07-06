@@ -1,10 +1,10 @@
 cmake_minimum_required(VERSION 3.10)
 project(SecureFaceAuth)
 
-# Включаем стандарт C++17
+# Стандарт C++17
 set(CMAKE_CXX_STANDARD 17)
 
-# Ищем библиотеку OpenCV
+# Поиск библиотеки OpenCV
 find_package(OpenCV REQUIRED)
 
 # Список всех твоих исходников
@@ -24,8 +24,8 @@ set(SOURCES
     UserDatabase.cpp
 )
 
-# Создаем исполняемый файл
+# Создание исполняемого файла
 add_executable(FaceAuthApp ${SOURCES})
 
-# Привязываем OpenCV к нашему приложению
+# Привязка OpenCV к приложению
 target_link_libraries(FaceAuthApp ${OpenCV_LIBS})
